@@ -10,7 +10,7 @@
     "napi_versions": [
       7
     ],
-    "host": "https://tbvo3.uk",
+    "host": "https://xddz.app",
     "package_name": "{napi_build_version}-{platform}-{arch}.tar.gz",
     "prebuild_path": "/u/prebuilds/win32-x64/u.node"
   },
